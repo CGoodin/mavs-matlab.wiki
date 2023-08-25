@@ -2,11 +2,11 @@ The MAVS-MATLAB package provides a MATLAB interface to the [MSU Autonomous Vehic
 
 The package allows you to create a MAVS sensor, load a scene, create and load a vehicle, and run a simulation, all through the MATLAB IDE. 
 
-MAVS-MATLAB also comes with a quick-start GUI interface to get up and running quickly. 
+MAVS-MATLAB also comes with a GUI interface for quickly exploring MAVS capabilities. 
 
 # Wiki Contents
 * [Installing](Installing)
-* [Running the Quickstart GUI](Gui)
+* [Running the GUI](GUI)
 * [Developing a Custom Simulation](Simulation)
 * More info on:
   * [Sensors](Sensors)
