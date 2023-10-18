@@ -7,8 +7,4 @@ MAVS-MATLAB also comes with a GUI interface for quickly exploring MAVS capabilit
 # Wiki Contents
 * [Installing](Installing)
 * [Running the GUI](GUI)
-* [Developing a Custom Simulation](Simulation)
-* More info on:
-  * [Sensors](Sensors)
-  * [Scenes](Scenes)
-  * [Vehicles](Vehicles)
+* [Using the API](API)
